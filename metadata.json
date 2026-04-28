@@ -1,0 +1,6 @@
+{
+  "name": "Iris  Classifier",
+  "description": "A professional machine learning dashboard for classifying Iris flower species using multiple algorithms, interactive visualizations, and real-time predictions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
